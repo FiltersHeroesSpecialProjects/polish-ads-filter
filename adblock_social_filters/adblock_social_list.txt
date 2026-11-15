@@ -6,8 +6,8 @@
 ! Required: Do poprawnego działania wymagana jest lista EasyList Social List (EasyList – Social Widgets) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
 ! Collaborators: MajkiIT, blocker999, hawkeye116477, xxcriticxx, KonoromiHimaries, RikoDEV, krystian3w
 ! Homepage: https://www.certyficate.it/
-! Version: 2026.10.18.1
-! Last modified: Sun, 18 Oct 2026, 20:11 UTC+00:00
+! Version: 2026.11.15.0
+! Last modified: Sun, 15 Nov 2026, 18:53 UTC+00:00
 ! Expires: 2 days
 ! Support:
 !   Email => errorsfilters@certyficate.it
@@ -18,7 +18,7 @@
 ! Copyright © 2026 Certyficate IT
 ! Copyright © 2026 Filters Heroes
 ! Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-! v.2026.10.18.1 aktualizacja: nie, 18 paź 2026, 20:11 UTC+00:00
+! v.2026.11.15.0 aktualizacja: nie, 15 lis 2026, 18:53 UTC+00:00
 !
 !
 !#safari_cb_affinity(social)
@@ -75,7 +75,6 @@ esensja.pl###FBox
 facetikuchnia.com.pl,kobiecyhumor.pl,telewizja-cyfrowa.com,znaczkijakrobaczki.pl##.ppsPopupFbLikeShell, #ppsPopupBgOverlay
 fakt.pl,medonet.pl##.facebookLikePopup
 fakt.pl,medonet.pl##.withFPU::before
-fifek.pl###ips-popup, #ips-popup-wrapper
 forum.grywamtu.pl###pop-slap[data-hello-text], .bg-pop-over
 forum.joomla.pl###fancybox-overlay, #fancybox-wrap
 fotoprzyroda.pl###sosinvision_popup
@@ -258,6 +257,7 @@ zmianywzyciu.pl###popup_facebook
 ~pl##.social--link-bluesky:lang(pl)
 ~pl##.social--link-fb:lang(pl)
 ~pl##.wp-social-box:lang(pl)
+~pl##:not([class^="css-"][class*=" r-"]) > a[href*="//x.com/intent/tweet"]:lang(pl)
 ~pl##a[href*="//twitter.com/home?status="]:lang(pl)
 ~pl##a[href*="//twitter.com/intent/tweet"]:lang(pl)
 ~pl##a[href*="//twitter.com/share?url="]:lang(pl)
@@ -268,7 +268,6 @@ zmianywzyciu.pl###popup_facebook
 ~pl##a[href*="//www.x.com/intent/tweet"]:lang(pl)
 ~pl##a[href*="//www.x.com/share?url="]:lang(pl)
 ~pl##a[href*="//x.com/home?status="]:lang(pl)
-~pl##a[href*="//x.com/intent/tweet"]:lang(pl)
 ~pl##a[href*="//x.com/share?url="]:lang(pl)
 ~pl##a[href*="://plus.google.com/"]:lang(pl)
 ~pl##a[href*="google.com/+"]:lang(pl)
@@ -919,7 +918,7 @@ pl,tv##div#facebook-comments[class] > a.comments-facebook[href="#"]
 3xk.pl##.footer_contact div.ft_sec:nth-of-type(2)
 3xk.pl##.footer_contact__social
 3xk.pl##div.footer_contact__div:nth-of-type(2)
-4adstudio.pl,4f.com.pl,4keepers.pl,4media.com,a-z-decor.eu,abant.pl,adguard-dns.io,adguard-vpn.com,adpresso.pl,advanced-ip-scanner.com,aeropolisa.pl,aftermarket.pl,agdrtv24.pl,agrofakt.pl,akademiafamilijna.pl,alepitny.pl,alergie-pokarmowe.pl,alesoczewki.com,aluna.eu,americanclub.pl,antyart13.pl,apap.pl,aplikuj.pl,aptekapharmaland.pl,architektura.info,art-deweloper.pl,artyferia.pl,as.cmielow.com.pl,asago.pl,asta-net.pl,aukso.pl,autocentrum.pl,avisplacezabaw.pl,awans-bhp.pl,axadirect.pl,banach.pl,bananki.pl,batteryguru.eu,batteryland.com,bbcpolska.com,bediet.pl,beltone-polska.eu,beltone-polska.pl,beta-narzedzia.pl,bialawydra.pl,biblioteka-jablonna.eu,bivert.pl,bogdanca.pl,brandvital.eu,breakplan.pl,brenda.pl,brif.pl,brolerserwis.pl,budownictwo.pl,bytheway.pl,calypso.com.pl,carguru.com.pl,carraro24.com,cba.pl,centramedycznemedyceusz.pl,centrummedialne.pl,cenum.pl,cert.orange.pl,cert.pl,cesin.pl,cezal.lublin.pl,cezar.eu,chemet.com.pl,chojnice24.pl,circlek.pl,clinex.com.pl,clinic4car.pl,cmentarze.lebork.pl,codojedzenia.pl,columbusenergy.pl,corteva.pl,cos.pl,crimeinvestigation.pl,csw.torun.pl,cyberprofilaktyka.pl,cyclonis.com,czasnawnetrze.pl,darex-kuchnie.pl,darymex.pl,debiutplus.pl,dekordia.pl,dentalprotetica.pl,dine4fit.pl,dionp.pl,direct.money.pl,diversesystem.com,doba.pl,dobrzemieszkaj.pl,doppelherz.pl,dreweks.eu,drewnolandia.pl,drogeriejasmin.pl,drogerienatura.pl,dzialoszyce.pl,dziendobrysklep.com,e-medest.pl,e-serafin.pl,e-szkolniak.pl,echo24.tv,echomedia.info,eelektryka.com,eglos.pl,ekologiczny.pl,elma-rk.pl,eluban.pl,enel.pl,eofficemedia.pl,epaypolska.pl,epenta.pl,estradaistudio.pl,etim.pl,etipolam.com.pl,euautomation.com,eurobank.pl,eurogamer.pl,expresselblag.pl,expresspaslek.pl,fakt.pl,faktykaliskie.info,farmapol.pl,fashion.solano-shop.com,fastenerpoland.pl,ferratum.pl,fibaro.com,fillup.pl,filmopedia.org,flagi-sign.com.pl,flora-fauna.pl,florexpol.eu,forsal.pl,fotopolis.pl,franmo.pl,freeoffice.com,galeria-dominikanska.pl,galeriabronowice.pl,galiciajewishmuseum.org,gazetaolsztynska.pl,gazetasredzka.pl,gazetaweselna.pl,geers.pl,gliwickirower.pl,global.transitions.com,glucholazy.eu,gobloo.pl,godanparty.pl,goodspeed.pl,gravit.pl,grctechnologie.pl,grill360.pl,grouponpoland.pl,hadex.pl,hadexdevelopment.pl,hammeromania.pl,hardreset.info,herbapol.krakow.pl,hg.eu,historytv.pl,hobbyzone.pl,hurtownia-narzedzi.pl,hurtowniakluczy.pl,hyundai.pl,idhosting.pl,ielektronarzedzia.pl,ifm.com,iformatki.pl,ilovepdf.com,industrial.pl,ine.com.pl,infakt.pl,infoaudio.pl,inkubatorstarter.pl,intellect.pl,interankiety.pl,iokucia.pl,iparts.pl,iposto.com,ipragapoludnie.pl,isl.pl,isof.pl,jagiellonski.pl,jasam.eu,joannalech.pl,jpg.pl,jpk.info.pl,justbefit.pl,karoseria.eu,katowice-drzwi.pl,kibice.net,kierunektokio.pl,klett.pl,kobiety.pl,komorkomat.pl,koral.com.pl,kotlinanatury.pl,krawczyk.info,kredytmarket.com,ksiazka.krakow.pl,kukbuk.pl,kurasinski.com,lajtmobile.pl,larslarslars.pl,lays.pl,lazienkaplus.pl,leadstar.pl,legia.net,lento.pl,lewica2019.pl,liderbudowlany.pl,link4.pl,lisner.pl,listonic.com,liveonlineradio.net,lokalna24.pl,lol24.com,lublin112.pl,m.superbiz.se.pl,magazyngitarzysta.pl,magazynkuchenny.com,magazynperkusista.pl,magicznyogrod.pl,malako.pl,maldrew.com.pl,malwarebytes.com,mamsmartfona.pl,mango.pl,marginesy.com.pl,marketingdlaludzi.pl,masarniakrzys.pl,mateuszciawlowski.pl,maxmodels.pl,meblobranie.pl,media-tech.eu,mensahome.eu,metaltech.sklep.pl,miastojestnasze.org,mikolaj.org.pl,mjakmama24.pl,modny-dzieciak.pl,moi-mili.pl,mojanorwegia.pl,mora.com.pl,mujlekarnik.cz,mustache.pl,mytrendyphone.pl,mzbm.tychy.pl,nafciarze.info,nasionakujawskie.pl,nautilus.net.pl,nbsklep.pl,newmanstudio.pl,news.hrd.pl,nexis.pl,nextbike.pl,niechcial.io,nieznany-numer.pl,niszczarki24.pl,niw.gov.pl,novet.eu,nowymarketing.pl,nowyobywatel.pl,nportal.no,ntfy.pl,oknoplast.com.pl,optitaxi.pl,organic24.pl,osmpower.pl,otoz.pl,outsourcingportal.eu,pakamera.pl,paranienormalni.com,pasaztesco.pl,password.kaspersky.com,paysafecard.com,payu.pl,payukraine.com,pdaclub.pl,perfumesclub.pl,peugeot.pl,piekielko.com,piotrkow.pl,pl.000webhost.com,pl.dreamstime.com,pl.investing.com,pl.ryobitools.eu,pl.vpnmentor.com,pl.weekendmaxmara.com,plichwyscig.pl,plk.pl,pogonszczecin.pl,pogradajmy.pl,pokato.pl,pol-skone.pl,polska-telewizja.co.uk,polskawoda.com.pl,polskieradio.pl,pomagam.wwf.pl,poradykomputerowe.pl,portalpomorza.pl,portalsamorzadowy.pl,portalspozywczy.pl,portpraski.pl,pozyczkowy-portal.pl,pragma.pl,prettyone.pl,primulator.pl,printer4.pl,prospero.e-teatr.pl,prostozmostu.pl,przegladpiaseczynski.pl,przekazypieniezne.com,psl.pl,pszczyna.pl,punktolejowy.pl,purepc.pl,pwik.gliwice.pl,pzpn.pl,radca.prawny.com.pl,radiobonton.pl,radioplus.com.pl,rajska.info,raven-fishing.pl,readspeaker.com,realmeshop.pl,remax-gold.pl,rk-technology.com.pl,rmdc.rh.pl,rolmarket.pl,rowermevo.pl,rs-handmade.com,sages.com.pl,salontechniczny.pl,sandomierztv.pl,sare.pl,seat.plichta.com.pl,segregatory.pl,selectshop.pl,sennheiser.pl,serwiskorporacyjny.maxcom.pl,sevikebab.pl,sicher-bautechnik.com,siecbudowlana.pl,silentiumpc.com,silveradochristmasornaments.com,sipma.pl,skierniewice.eu,sklep.agroczesci.pl,sklep.czytajsklad.com,sklep.elitpolska.pl,sklep.hard-pc.pl,sklep.legia.com,sklepmrowka.pl,slowopodlasia.pl,slzpn.katowice.pl,smbieluch.pl,smieszneprezenty.com.pl,smolar.pl,sokolka.com.pl,sonos.com,spokey.pl,sportowo-medyczna.pl,srodaslaska.pl,staltech.biz,starstv.eu,steven.pl,strzelce360.pl,styl.fm,subiektywnieofinansach.pl,sugester.pl,sulky-burel.pl,surfshark.com,sweetdecor.pl,swiatwyscigow.pl,swietywojciech.pl,swiezyzna.pl,sygic.com,szczecin.eu,szczecinek.com,szkolajazdykoronamm.pl,szybkagotowka.pl,tabelaofert.pl,tago.com.pl,tally-weijl.com,taniec.com.pl,targi.krakow.pl,tastestore.pl,tatromaniak.pl,tawernaskipperow.pl,tb7.pl,tchibo-coffeeservice.pl,tczewska.pl,teatrologia.pl,teologiapolityczna.pl,termokubki.com.pl,tias.pl,timetrend.pl,tinystar.pl,toip-firmy.santander.pl,tomak.pl,transfering.pl,tvasta.pl,tvokazje.pl,tvsudecka.pl,tydzienzpuszczabialowieska.pl,tygodnikprudnicki.pl,tygodniowa.pl,ue.wroc.pl,ukrainashop.com,umtychy.pl,uns.pl,upwr.edu.pl,versus.com,virginmobile.pl,vivaldi.com,vod.tvp.pl,warsawdowntown.pl,waszaedukacja.pl,wegeguru.pl,weranda.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl,widoczni.com,wieniec24.pl,wizaz24.pl,wkret-met.com,wnp.pl,wolf-garten.com.pl,woobykids.com,wp.tv,wrocnet.pl,wspanialewesele.com.pl,www.kalisz.pl,www.philips.pl,www.pit.pl,www.pkobp.pl,wyciagarki.eu,wydawnictwoliterackie.pl,wypozyczalniachoinek.eu,wysylkowo.pl,xt7.pl,yanosik.pl,yessport.pl,zaadoptujrzeke.pl,zaradnyfinansowo.pl,zaufanatrzeciastrona.pl,zawisza.szkola.pl,zdrowenienudne.pl,zenbox.pl,zimowynarodowy.pl,ziolowyzakatek.sklep.pl,zlocieniec.pl,znanylekarz.pl,zoosafari.com.pl,zwrot.cz,zygzaksnow.pl##.social
+4adstudio.pl,4f.com.pl,4keepers.pl,4media.com,a-z-decor.eu,abant.pl,adguard-dns.io,adguard-vpn.com,adpresso.pl,advanced-ip-scanner.com,aeropolisa.pl,aftermarket.pl,agdrtv24.pl,agrofakt.pl,akademiafamilijna.pl,alepitny.pl,alergie-pokarmowe.pl,alesoczewki.com,aluna.eu,americanclub.pl,antyart13.pl,apap.pl,aplikuj.pl,aptekapharmaland.pl,architektura.info,art-deweloper.pl,artyferia.pl,as.cmielow.com.pl,asago.pl,asta-net.pl,aukso.pl,autocentrum.pl,avisplacezabaw.pl,awans-bhp.pl,axadirect.pl,banach.pl,bananki.pl,batteryguru.eu,batteryland.com,bbcpolska.com,bediet.pl,beltone-polska.eu,beltone-polska.pl,beta-narzedzia.pl,bialawydra.pl,biblioteka-jablonna.eu,bivert.pl,bogdanca.pl,brandvital.eu,breakplan.pl,brenda.pl,brif.pl,brolerserwis.pl,budownictwo.pl,bytheway.pl,calypso.com.pl,carguru.com.pl,carraro24.com,cba.pl,centramedycznemedyceusz.pl,centrummedialne.pl,cenum.pl,cert.orange.pl,cert.pl,cesin.pl,cezal.lublin.pl,cezar.eu,chemet.com.pl,chojnice24.pl,circlek.pl,clinex.com.pl,clinic4car.pl,cmentarze.lebork.pl,codojedzenia.pl,columbusenergy.pl,corteva.pl,cos.pl,crimeinvestigation.pl,csw.torun.pl,cyberprofilaktyka.pl,cyclonis.com,czasnawnetrze.pl,darex-kuchnie.pl,darymex.pl,debiutplus.pl,dekordia.pl,dentalprotetica.pl,dine4fit.pl,dionp.pl,direct.money.pl,diversesystem.com,doba.pl,dobrzemieszkaj.pl,doppelherz.pl,dreweks.eu,drewnolandia.pl,drogeriejasmin.pl,drogerienatura.pl,dzialoszyce.pl,dziendobrysklep.com,e-medest.pl,e-serafin.pl,e-szkolniak.pl,echo24.tv,echomedia.info,eelektryka.com,eglos.pl,ekologiczny.pl,elma-rk.pl,eluban.pl,enel.pl,eofficemedia.pl,epaypolska.pl,epenta.pl,estradaistudio.pl,etim.pl,etipolam.com.pl,euautomation.com,eurobank.pl,eurogamer.pl,expresselblag.pl,expresspaslek.pl,fakt.pl,faktykaliskie.info,farmapol.pl,fashion.solano-shop.com,fastenerpoland.pl,ferratum.pl,fibaro.com,fillup.pl,filmopedia.org,flagi-sign.com.pl,flora-fauna.pl,florexpol.eu,fotopolis.pl,franmo.pl,freeoffice.com,galeria-dominikanska.pl,galeriabronowice.pl,galiciajewishmuseum.org,gazetaolsztynska.pl,gazetasredzka.pl,gazetaweselna.pl,geers.pl,gliwickirower.pl,global.transitions.com,glucholazy.eu,gobloo.pl,godanparty.pl,goodspeed.pl,gravit.pl,grctechnologie.pl,grill360.pl,grouponpoland.pl,hadex.pl,hadexdevelopment.pl,hammeromania.pl,hardreset.info,herbapol.krakow.pl,hg.eu,historytv.pl,hobbyzone.pl,hurtownia-narzedzi.pl,hurtowniakluczy.pl,hyundai.pl,idhosting.pl,ielektronarzedzia.pl,ifm.com,iformatki.pl,ilovepdf.com,industrial.pl,ine.com.pl,infakt.pl,infoaudio.pl,inkubatorstarter.pl,intellect.pl,interankiety.pl,iokucia.pl,iparts.pl,iposto.com,ipragapoludnie.pl,isl.pl,isof.pl,jagiellonski.pl,jasam.eu,joannalech.pl,jpg.pl,jpk.info.pl,justbefit.pl,karoseria.eu,katowice-drzwi.pl,kibice.net,kierunektokio.pl,klett.pl,kobiety.pl,komorkomat.pl,koral.com.pl,kotlinanatury.pl,krawczyk.info,kredytmarket.com,ksiazka.krakow.pl,kukbuk.pl,kurasinski.com,lajtmobile.pl,larslarslars.pl,lays.pl,lazienkaplus.pl,leadstar.pl,leczna.pl,legia.net,lento.pl,lewica2019.pl,liderbudowlany.pl,link4.pl,lisner.pl,listonic.com,liveonlineradio.net,lokalna24.pl,lol24.com,lublin112.pl,m.superbiz.se.pl,magazyngitarzysta.pl,magazynkuchenny.com,magazynperkusista.pl,magicznyogrod.pl,malako.pl,maldrew.com.pl,malwarebytes.com,mamsmartfona.pl,mango.pl,marginesy.com.pl,marketingdlaludzi.pl,masarniakrzys.pl,mateuszciawlowski.pl,maxmodels.pl,meblobranie.pl,media-tech.eu,mensahome.eu,metaltech.sklep.pl,miastojestnasze.org,mikolaj.org.pl,mjakmama24.pl,modny-dzieciak.pl,moi-mili.pl,mojanorwegia.pl,mora.com.pl,mujlekarnik.cz,mustache.pl,mytrendyphone.pl,mzbm.tychy.pl,nafciarze.info,nasionakujawskie.pl,nautilus.net.pl,nbsklep.pl,newmanstudio.pl,news.hrd.pl,nexis.pl,nextbike.pl,niechcial.io,nieznany-numer.pl,niszczarki24.pl,niw.gov.pl,novet.eu,nowymarketing.pl,nowyobywatel.pl,nportal.no,ntfy.pl,oknoplast.com.pl,optitaxi.pl,organic24.pl,osmpower.pl,otoz.pl,outsourcingportal.eu,pakamera.pl,paranienormalni.com,pasaztesco.pl,password.kaspersky.com,paysafecard.com,payu.pl,pdaclub.pl,perfumesclub.pl,peugeot.pl,piekielko.com,piotrkow.pl,pl.000webhost.com,pl.dreamstime.com,pl.investing.com,pl.ryobitools.eu,pl.vpnmentor.com,pl.weekendmaxmara.com,plichwyscig.pl,plk.pl,pogonszczecin.pl,pogradajmy.pl,pokato.pl,pol-skone.pl,polska-telewizja.co.uk,polskawoda.com.pl,polskieradio.pl,pomagam.wwf.pl,poradykomputerowe.pl,portalpomorza.pl,portalsamorzadowy.pl,portalspozywczy.pl,portpraski.pl,pozyczkowy-portal.pl,pragma.pl,prettyone.pl,primulator.pl,printer4.pl,prospero.e-teatr.pl,prostozmostu.pl,przegladpiaseczynski.pl,przekazypieniezne.com,psl.pl,pszczyna.pl,punktolejowy.pl,purepc.pl,pwik.gliwice.pl,pzpn.pl,radca.prawny.com.pl,radiobonton.pl,radioplus.com.pl,rajska.info,raven-fishing.pl,readspeaker.com,realmeshop.pl,remax-gold.pl,rk-technology.com.pl,rmdc.rh.pl,rolmarket.pl,rowermevo.pl,rs-handmade.com,sages.com.pl,salontechniczny.pl,sandomierztv.pl,sare.pl,seat.plichta.com.pl,segregatory.pl,selectshop.pl,sennheiser.pl,serwiskorporacyjny.maxcom.pl,sevikebab.pl,sicher-bautechnik.com,siecbudowlana.pl,silentiumpc.com,silveradochristmasornaments.com,sipma.pl,skierniewice.eu,sklep.agroczesci.pl,sklep.czytajsklad.com,sklep.elitpolska.pl,sklep.hard-pc.pl,sklep.legia.com,sklepmrowka.pl,slowopodlasia.pl,slzpn.katowice.pl,smbieluch.pl,smieszneprezenty.com.pl,smolar.pl,sokolka.com.pl,sonos.com,spokey.pl,sportowo-medyczna.pl,srodaslaska.pl,staltech.biz,starstv.eu,steven.pl,strzelce360.pl,styl.fm,subiektywnieofinansach.pl,sugester.pl,sulky-burel.pl,surfshark.com,sweetdecor.pl,swiatwyscigow.pl,swietywojciech.pl,swiezyzna.pl,sygic.com,szczecin.eu,szczecinek.com,szkolajazdykoronamm.pl,szybkagotowka.pl,tabelaofert.pl,tago.com.pl,tally-weijl.com,taniec.com.pl,targi.krakow.pl,tastestore.pl,tatromaniak.pl,tawernaskipperow.pl,tb7.pl,tchibo-coffeeservice.pl,tczewska.pl,teatrologia.pl,teologiapolityczna.pl,termokubki.com.pl,tias.pl,timetrend.pl,tinystar.pl,toip-firmy.santander.pl,tomak.pl,transfering.pl,tvasta.pl,tvokazje.pl,tvsudecka.pl,tydzienzpuszczabialowieska.pl,tygodnikprudnicki.pl,tygodniowa.pl,ue.wroc.pl,ukrainashop.com,umtychy.pl,uns.pl,upwr.edu.pl,versus.com,virginmobile.pl,vivaldi.com,vod.tvp.pl,warsawdowntown.pl,waszaedukacja.pl,wegeguru.pl,weranda.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl,widoczni.com,wieniec24.pl,wizaz24.pl,wkret-met.com,wnp.pl,wolf-garten.com.pl,woobykids.com,wp.tv,wrocnet.pl,wspanialewesele.com.pl,www.kalisz.pl,www.philips.pl,www.pit.pl,www.pkobp.pl,wyciagarki.eu,wydawnictwoliterackie.pl,wypozyczalniachoinek.eu,wysylkowo.pl,xt7.pl,yanosik.pl,yessport.pl,zaadoptujrzeke.pl,zaradnyfinansowo.pl,zaufanatrzeciastrona.pl,zawisza.szkola.pl,zdrowenienudne.pl,zenbox.pl,zimowynarodowy.pl,ziolowyzakatek.sklep.pl,zlocieniec.pl,znanylekarz.pl,zoosafari.com.pl,zwrot.cz,zygzaksnow.pl##.social
 4dd.pl##.list-12 > li
 4fizjo.pl,dpcraft.pl,drzwimartom.pl,dstreet.pl,idosell.com,jerkbait.pl,klima-venta.pl,luxdentica.pl,veneo.pl,zegaryzegarki.pl##.social_media
 4fun.tv##div > a[href*="facebook.com/4FUN.TV/" i] .fa, div > a[href*="twitter.com/4_fun_tv"] .fa, div > a[href*="youtube.com/4funtvextra"] .fa, div > a[href*="instagram.com/4fun.tv/"] .fa
@@ -946,7 +945,7 @@ pl,tv##div#facebook-comments[class] > a.comments-facebook[href="#"]
 4programmers.net##i[data-icon^="contactUs"]:not([data-icon$="Github"])
 4programmers.net,odpady.chorzow.eu###facebook-button
 4run.pl##.headerSocial, .footerSocialMedia
-4szpaki.pl,at-outlet.pl,biustonoszedokarmienia.pl,bookbook.pl,cocolita.pl,darmarsklep.pl,deezee.pl,e-sas.pl,emanta.pl,eoptic.pl,hairpro.pl,hap.pl,harmoniasmakow.pl,ikonka.eu,jarmix-militaria.pl,kakto.pl,life-care.pl,menland.pl,mikesport.pl,nalepsze.pl,nowafarmacja.pl,powerlook.pl,walizkazabawek.pl,wphw.pl,wyspaszkrabow.pl,zadowolenie.pl,zico-bike.pl##.social-profiles-info
+4szpaki.pl,at-outlet.pl,audiomagic.pl,biustonoszedokarmienia.pl,bookbook.pl,cocolita.pl,darmarsklep.pl,deezee.pl,e-sas.pl,emanta.pl,eoptic.pl,hairpro.pl,hap.pl,harmoniasmakow.pl,ikonka.eu,jarmix-militaria.pl,kakto.pl,life-care.pl,menland.pl,mikesport.pl,nalepsze.pl,nowafarmacja.pl,powerlook.pl,walizkazabawek.pl,wphw.pl,wyspaszkrabow.pl,zadowolenie.pl,zico-bike.pl##.social-profiles-info
 5el.pl##.widget_black_studio_tinymce.uk-panel:nth-of-type(3)
 5mindlazdrowia.pl##.footer-widget-2
 5mindlazdrowia.pl,galeriavictoria.pl,kupbuty.com##.instagram-grid
@@ -961,6 +960,7 @@ pl,tv##div#facebook-comments[class] > a.comments-facebook[href="#"]
 10minut.xyz###footerwrap > div > .row > div.col-lg-4:nth-of-type(2)
 20lat.interia.pl##.fb-share-btn
 24gliwice.pl,aero2.pl,amfetamina.promo,creativedeco.pl,damianparol.com,drzwipartnerkrakow.pl,dzdn.pl,dzikapolska.org,finereader.pl,foldach.pl,foodarea.pl,fundacjawolnosci.org,kago.pl,kawiarniabezcukru.pl,konsolowe.info,kreatywni.co,kruczek.pl,lisiesprawy.pl,medicept.pl,nowamuzyka.pl,paweltkaczyk.com,piu.org.pl,radiojura.pl,rozaniec.eu,stargard.news,termalica.brukbet.com,trenerangielskiego.com,ttg.com.pl,wierzbowyjar.pl,yenn.eu##.menu-item a[href*="facebook.com/"]
+24jgora.pl,24wroclaw.pl,babice24.pl,bbfan.pl,bp24.pl,checkpress.pl,ciechanowinaczej.pl,ctmyslowice.pl,czaschojnic.pl,ddb24.pl,debica24.eu,dobroni.pl,dzikieradio.pl,e-kg.pl,e-sochaczew.pl,e-wyszogrod.pl,egarwolin.pl,egorzow.pl,ekoscian.eu,ekspresjaroslawski.pl,eprzasnysz.pl,eradzyn.pl,ewysmaz.pl,fakty.bialystok.pl,galopuje.pl,golub-cgd.pl,gpr24.pl,gryfinska.pl,ibemowo.pl,ibialoleka.pl,ibielany.pl,ibielsk.pl,ikampinos.pl,imokotow.pl,info.mragowo.pl,infokonin.pl,inowroclaw.info.pl,iochota.pl,iotwock.pl,ipragapolnoc.pl,ipragapoludnie.pl,irembertow.pl,iskierniewice.pl,isrodmiescie.pl,itargowek.pl,itvpiaseczno.pl,iursus.pl,iursynow.pl,iwawer.pl,iwesola.pl,iwilanow.pl,iwola.pl,izabelin24.pl,izoliborz.pl,izyrardow.pl,jaw.pl,karkonoszego.pl,kartuzy.info,katowice24.info,konecki24.pl,koscierski.info,krasnik24.pl,kulisy.net,kurierbytowski.com.pl,kuriergmin.pl,kurierpodlaski.pl,lipno-cli.pl,losice.info,lowicz24.eu,lukow.tv,magazynnaszczycie.pl,mojestrone.com,mylomza.pl,nolesnica.pl,nowagazeta.pl,nowawrzesnia.pl,nowinybartoszyce.pl,nowinyketrzyn.pl,nowinylidzbark.pl,nowinynyskie.com.pl,nwloclawek.pl,ototorun.pl,palukimogilno.pl,palukiznin.pl,pilaonline.pl,plonszczak.pl,politykazdrowotna.com,poluje.pl,posty.pl,powiatowa.info,profitnes.pl,pultusk24.pl,radiotorun.pl,radomszczanska.pl,regionalna24.pl,rypin-cry.pl,sejny.net,siemiatycze24.pl,skarzyski.eu,starachowicki.eu,szydlowiecki.eu,temat.net,tp.com.pl,trojmiejski.pl,tudeblin.pl,tulegnica.pl,turyki.pl,tuzywiec.pl,tygodnikregionalna.pl,wabrzezno-cwa.pl,wdi24.pl,wedkarzebezbarier.pl,wideoportal.tv,wio.waw.pl,wlodawa24.pl,wterenie.pl,zambrow.org,zegluje.pl,zlotowskie.pl,zycie.pl,zyciekalisza.pl,zyciesokolowa.pl,zyciewegrowa.pl###webshareapiButton
 24jgora.pl,24wroclaw.pl,babice24.pl,bbfan.pl,bp24.pl,checkpress.pl,ciechanowinaczej.pl,ctmyslowice.pl,czaschojnic.pl,ddb24.pl,debica24.eu,dobroni.pl,dzikieradio.pl,e-kg.pl,e-sochaczew.pl,e-wyszogrod.pl,egarwolin.pl,egorzow.pl,ekoscian.eu,ekspresjaroslawski.pl,eprzasnysz.pl,eradzyn.pl,ewysmaz.pl,fakty.bialystok.pl,galopuje.pl,golub-cgd.pl,gpr24.pl,gryfinska.pl,ibemowo.pl,ibialoleka.pl,ibielany.pl,ibielsk.pl,ikampinos.pl,imokotow.pl,info.mragowo.pl,infokonin.pl,inowroclaw.info.pl,iochota.pl,iotwock.pl,ipragapolnoc.pl,ipragapoludnie.pl,irembertow.pl,iskierniewice.pl,isrodmiescie.pl,itargowek.pl,itvpiaseczno.pl,iursus.pl,iursynow.pl,iwawer.pl,iwesola.pl,iwilanow.pl,iwola.pl,izabelin24.pl,izoliborz.pl,izyrardow.pl,jaw.pl,karkonoszego.pl,kartuzy.info,konecki24.pl,koscierski.info,krasnik24.pl,kulisy.net,kurierbytowski.com.pl,kuriergmin.pl,kurierpodlaski.pl,lipno-cli.pl,losice.info,lowicz24.eu,lukow.tv,magazynnaszczycie.pl,mojestrone.com,mylomza.pl,nolesnica.pl,nowagazeta.pl,nowawrzesnia.pl,nowinybartoszyce.pl,nowinyketrzyn.pl,nowinylidzbark.pl,nowinynyskie.com.pl,nwloclawek.pl,ototorun.pl,palukimogilno.pl,palukiznin.pl,pilaonline.pl,plonszczak.pl,politykazdrowotna.com,poluje.pl,posty.pl,powiatowa.info,profitnes.pl,pultusk24.pl,radiotorun.pl,radomszczanska.pl,regionalna24.pl,rypin-cry.pl,sejny.net,siemiatycze24.pl,skarzyski.eu,starachowicki.eu,szydlowiecki.eu,temat.net,tp.com.pl,trojmiejski.pl,tudeblin.pl,tulegnica.pl,turyki.pl,tuzywiec.pl,tygodnikregionalna.pl,wabrzezno-cwa.pl,wdi24.pl,wedkarzebezbarier.pl,wideoportal.tv,wio.waw.pl,wlodawa24.pl,wterenie.pl,zambrow.org,zegluje.pl,zlotowskie.pl,zycie.pl,zyciekalisza.pl,zyciesokolowa.pl,zyciewegrowa.pl##.share__social:has(> a[href*=".com/"])
 24kato.pl,24zaglebie.pl,bytomski.pl,chorzowski.pl,glivice.pl,ngs24.pl,nowinytyskie.pl,piekary.info,rudzianin.pl,slazag.pl,tarnowskiegory.info,twojknurow.pl,zabrzenews.pl##.article__author__contact__socials > a:not([href^="mailto:"])
 24kato.pl,24zaglebie.pl,bytomski.pl,chorzowski.pl,glivice.pl,ngs24.pl,nowinytyskie.pl,piekary.info,rudzianin.pl,slazag.pl,tarnowskiegory.info,twojknurow.pl,zabrzenews.pl##.article__author__contact__socials a:not([href^="mailto:"])
@@ -1002,7 +1002,7 @@ a2mobile.pl#?#footer .text-center:has-text(Znajdź)
 a-tab.com.pl,wynajmijhakera.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="x.com"], [href*="linkedin.com"])
 ab-partners.pl##.c-footer__icon-box
 aba-sport.pl##.footer-bookmarklets
-abc-zoosklep.pl,agro-met.com.pl,agropol24.pl,almette.pl,amperlux.pl,aplikuj.pl,bgk.pl,bialystok.pl,bispol.pl,bluecity.pl,caritaspoznan.pl,cedrus.com.pl,cobbo.pl,comperia.pl,contented.pl,conversion.pl,damy-rade.info,diablochairs.com,digitalpoland.org,dlalakierni.pl,download.net.pl,drzwi-cal.pl,duka.com,ekoj.pl,epione.pl,foodfakty.pl,freshmail.pl,gandalf.com.pl,gardenflora.pl,gbs.pl,gdygrasz.pl,gembird.com,glassio.pl,global-serwis.pl,hellomood.pl,help.activy.pl,hurt.com.pl,ibuprom.pl,iksoris.pl,imgw.pl,itmag.pl,jagadzet.pl,jush.pl,kaliber.pl,kleszcze.info.pl,koloryflugger.pl,ksiegarniahada.pl,kup.tvn24.pl,kursnaeuro.pl,lechia.pl,leddo.pl,legionisci.com,literia.pl,lunter.com,magazyn.wp.pl,media-tech.eu,miodykrupiec.pl,mualasklep.pl,mycompanypolska.pl,narzedziowy24.eu,northcoast.pl,onet.pl,onnetwork.tv,operatorzy.pl,pakomat.pl,parp.gov.pl,pcformat.pl,piekarniaklos.pl,pieknowdomu.pl,pikscode.pl,plushbezlimitu.pl,porta.com.pl,press.pl,presta.design,profidachy.pl,prosupport.com.pl,przyjazne-deklaracje.pl,pushpushgo.com,quicktip.wp.pl,redragon.shop,roltrans.eu,sharpconsumer.pl,sigma-sklep.pl,simet.com.pl,sklep.gadowskiksiegarnia.pl,sklep.lobos.pl,stolmot.com,stopdrapaniu.pl,stopsmoke-gobagz.wp.pl,swiatchoinek.com,system.mpay.pl,technoland.com.pl,terytorialsi.wp.mil.pl,tge.pl,tifo24.pl,tvs.pl,twojahistoriazbandi.wp.pl,twojsklep.pima-agro.pl,uniqa.pl,uniwersytetdzieci.pl,warta.pl,wella.com,wfdif.online,widex.pl,wik-tor.pl,wmrowisku.pl,wosp.org.pl,wsb.edu.pl,wydawnictwoolesiejuk.pl,wygodnadieta.pl,xlap24.pl,zakupywm1.pl,zobaczjestem.pl##.socials
+abc-zoosklep.pl,agro-met.com.pl,agropol24.pl,almette.pl,amperlux.pl,aplikuj.pl,bgk.pl,bialystok.pl,bispol.pl,bluecity.pl,caritaspoznan.pl,cedrus.com.pl,cobbo.pl,comperia.pl,contented.pl,conversion.pl,damy-rade.info,diablochairs.com,digitalpoland.org,dlalakierni.pl,download.net.pl,drzwi-cal.pl,duka.com,ekoj.pl,epione.pl,foodfakty.pl,freshmail.pl,gandalf.com.pl,gardenflora.pl,gbs.pl,gdygrasz.pl,gembird.com,glassio.pl,global-serwis.pl,hellomood.pl,help.activy.pl,hotelstok.pl,hurt.com.pl,ibuprom.pl,iksoris.pl,imgw.pl,itmag.pl,jagadzet.pl,jush.pl,kaliber.pl,kleszcze.info.pl,koloryflugger.pl,ksiegarniahada.pl,kup.tvn24.pl,kursnaeuro.pl,lechia.pl,leddo.pl,legionisci.com,literia.pl,lunter.com,magazyn.wp.pl,media-tech.eu,miodykrupiec.pl,mualasklep.pl,mycompanypolska.pl,narzedziowy24.eu,northcoast.pl,onet.pl,onnetwork.tv,operatorzy.pl,pakomat.pl,parp.gov.pl,pcformat.pl,piekarniaklos.pl,pieknowdomu.pl,pikscode.pl,plushbezlimitu.pl,porta.com.pl,press.pl,presta.design,profidachy.pl,prosupport.com.pl,przyjazne-deklaracje.pl,pushpushgo.com,quicktip.wp.pl,redragon.shop,roltrans.eu,sharpconsumer.pl,sigma-sklep.pl,simet.com.pl,sklep.gadowskiksiegarnia.pl,sklep.lobos.pl,stolmot.com,stopdrapaniu.pl,stopsmoke-gobagz.wp.pl,swiatchoinek.com,system.mpay.pl,technoland.com.pl,terytorialsi.wp.mil.pl,tge.pl,tifo24.pl,tvs.pl,twojahistoriazbandi.wp.pl,twojsklep.pima-agro.pl,uniqa.pl,uniwersytetdzieci.pl,warta.pl,wella.com,wfdif.online,widex.pl,wik-tor.pl,wmrowisku.pl,wosp.org.pl,wsb.edu.pl,wydawnictwoolesiejuk.pl,wygodnadieta.pl,xlap24.pl,zakupywm1.pl,zobaczjestem.pl##.socials
 abc.tvp.pl##.program__icons
 abc.tvp.pl#?#.article__icons-title:has-text(Udostępnij)
 abcalkoholu.pl##.menu-socials
@@ -1019,9 +1019,9 @@ abonament.alfaromeo.pl##.watch-us__headline
 about.google,wallet.google,www.android.com##.glue-social
 abrakadabra.sklep.pl,all4home.pl##.social a:not([href*="newsletter"])
 absolvent.pl##footer ul ~ ul ul > li > a[href*=".com/"]
-abud.pl,anitawu.pl,auchan.pl,delio.com.pl,dworska.pl,ecmentarze.pl,koleje-wielkopolskie.com.pl,oetker.pl,perwoll.pl,redgo.film,schwarzkopf.pl,sklepopon.com,smartwoods.pl,techgame.pl,weidemann.de,wokularach.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="youtube.com"])
+abud.pl,anitawu.pl,auchan.pl,delio.com.pl,dworska.pl,ecmentarze.pl,koleje-wielkopolskie.com.pl,oetker.pl,perwoll.pl,redgo.film,schwarzkopf.pl,sklepopon.com,smartwoods.pl,superpharm.pl,techgame.pl,weidemann.de,wokularach.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="youtube.com"])
 accent-bikes.com###right_icons
-accessmate.pl,artano.pl,beskidy.cafe,bielskiedrogi.pl,bielsko.biz,bielsko.info,bielsko.tv,borcas.eu,brenna.info,cieszyn.news,czecho.pl,czechowice.biz,czechowice.tv,djfranek.pl,dlabiura24.pl,dojnakrowa.pl,domar.pl,envelo.pl,epp-poland.com,forto.com,gov.pl,grupa-wolff.eu,icmarket.pl,jumo.pl,kariera.comarch.pl,kartony24.eu,kler.eu,kohnkebags.com,kris-wroclaw.pl,mojapraca.pl,mojelokum.pl,mypewex.com,myworld.com,oneplus.com,oponyexpress.pl,oppo.com,pancernik.eu,peak-bike.pl,pless-intermedia.pl,pless.pl,poczta-polska.pl,podczapla.pl,potreningu.pl,pracowniaef.pl,pszczyna.biz,pszczyna.tv,r.pl,resicapital.pl,skin79-sklep.pl,tecno-store.pl,teleguru.pl,thelion.pl,toponline.pl,transfery.info,turboportal.pl,tychy.info,urologia.katowice.pl,vichy.pl,vidaxl.pl,visplantis.pl,wenet.pl,wojsko-polskie.pl,wujekfranek.pl,zdzislowicz.pl,zielonehobby.com,zloteobraczki.pl,zteshop.pl,zywiecinfo.pl##.social-media
+accessmate.pl,artano.pl,beskidy.cafe,bielskiedrogi.pl,bielsko.biz,bielsko.info,bielsko.tv,borcas.eu,brenna.info,cieszyn.news,czecho.pl,czechowice.biz,czechowice.tv,djfranek.pl,dlabiura24.pl,dojnakrowa.pl,domar.pl,envelo.pl,epp-poland.com,forto.com,gov.pl,grupa-wolff.eu,icmarket.pl,jumo.pl,kariera.comarch.pl,kartony24.eu,kler.eu,kohnkebags.com,kris-wroclaw.pl,mojapraca.pl,mojelokum.pl,mypewex.com,myworld.com,oneplus.com,oponyexpress.pl,oppo.com,pancernik.eu,peak-bike.pl,pless-intermedia.pl,pless.pl,poczta-polska.pl,podczapla.pl,port-zdrowia.pl,potreningu.pl,pracowniaef.pl,pszczyna.biz,pszczyna.tv,r.pl,resicapital.pl,skin79-sklep.pl,tecno-store.pl,teleguru.pl,thelion.pl,toponline.pl,transfery.info,turboportal.pl,tychy.info,urologia.katowice.pl,vichy.pl,vidaxl.pl,visplantis.pl,wenet.pl,wojsko-polskie.pl,wujekfranek.pl,zdzislowicz.pl,zielonehobby.com,zloteobraczki.pl,zteshop.pl,zywiecinfo.pl##.social-media
 account.efortuna.pl##.wc-footer-social
 account.kaufland.com##.footer .footer-content
 account.skrill.com##.sign-up__footer-social
@@ -1037,7 +1037,7 @@ activia.pl###gatsby-focus-wrapper > header ~ main ~ div a[href*=".com/"]:is([hre
 activlab.pl##.fcbk-ico.ico
 activlab.pl##.socials .icons
 activsport.eu,casehome.pl,cyfra.eu,domasia.pl,e-fryzjernia.pl,ewimax.pl,fajnalazienka.com,fokus.pl,krakowsport.pl,megazoologiczny.pl,perfumeriainternetowa.pl,rosarosie.com,sklepmoto.eu,sportowybazar.pl##div[id*="tws_i_"]:has(a[href*="facebook.com/"], a[href*="instagram.com/"], a[href*="youtube.com/"], iframe[src*="facebook.com/"], iframe[src*="instagram.com/"], iframe[src*="youtube.com/"])
-activy.app,erli.pl,fluostudio.pl,pbkm.pl,wielkiprzegladzdrowia.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="linkedin.com"])
+activy.app,dsites.pl,erli.pl,fluostudio.pl,pbkm.pl,wielkiprzegladzdrowia.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="linkedin.com"])
 adamed.com##.site-footer__social-media
 adams.com.pl##.footer-container > .item:nth-of-type(5) > .moduleta
 adanakebab.pl##.facebook-with-icon
@@ -1080,6 +1080,7 @@ agapo.pl,sklep.mizar.com.pl,taktutanio.pl###wysZakladki > #pierwsza
 agat.eu##.facebook-slider-widget
 agat.eu##.pre-footer-left.col-md-4 > div.col-md-12:nth-of-type(5)
 agataberry.pl##.alder_facebook_widget
+agatakubat.pl##.bio-more a[href]:not([href^="mailto:"])
 agdmaniak.pl,blogomaniak.pl,fotomaniak.pl,gizmaniak.pl,gsmmaniak.pl,luxmaniak.pl,rtvmaniak.pl###okazja-dnia a[href*="facebook.com/"]
 agdmaniak.pl,blogomaniak.pl,fotomaniak.pl,gizmaniak.pl,gsmmaniak.pl,luxmaniak.pl,rtvmaniak.pl#?#h3:has-text(Nie przegap kolejnej promocji)
 agdmaniak.pl,blogomaniak.pl,fotomaniak.pl,gizmaniak.pl,gsmmaniak.pl,luxmaniak.pl,rtvmaniak.pl#?#h3:has-text(Nie przegap kolejnej promocji) ~ p
@@ -1260,7 +1261,7 @@ alejesmaku.pl##.footer_as_button2
 alekosmos.pl,batcave.com.pl,blog.centrum-hiperbaryczne.pl,booklips.pl,boskapszczola.pl,carsense.pl,cdn.ug.edu.pl,craftportal.pl,damagier.pl,david-durden.pl,doktorania.pl,elektrostymulatory.net,fama.org.pl,glodnapolka.pl,glyskincare.pl,jakpicwhisky.pl,kocialapka.org.pl,kwadranszpodkopem.com,madameedith.com,magnapolonia.org,malygeniusz.org,nono-store.pl,plusbiuro-police.pl,portal.region.info.pl,prokapitalizm.pl,promocje.msi.com,rynekfarb.pl,sierysuje.pl,stop-cham.pl,swiatdronow.pl,swingwithme.pl,vivio.pl,winers.pl,wittamina.pl,wnetrzaplusogrody.pl,wrodzinie.pl###text-3
 aleksandrow-lodzki.pl##.icons > .g.icon
 aleksandrow-lodzki.pl,e-kolo.pl,slupsk.pl##header a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], a[href*="youtube.com"])
-aleksandrow-lodzki.pl,edu-sense.com,entra.pl,grupaglasso.pl,instaling.pl,skorzewo.chatapolska.pl,www.pzu.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="youtube.com"])
+aleksandrow-lodzki.pl,edu-sense.com,entra.pl,fera.pl,grupaglasso.pl,instaling.pl,skorzewo.chatapolska.pl,www.pzu.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="youtube.com"])
 aleo.com##i[inlinesvg="assets/icons/share.svg"]
 aleokulary.com###footer .column_1 table:not([class]) td:nth-child(-n+2)
 aleokulary.com,ekologiczny.pl,hotspray.pl,moto125.pl,posciel.mazury.pl,sklephormann.pl,tylkostylowe.pl,wodna-kraina.pl###widget_shop1
@@ -1589,6 +1590,7 @@ atrexpress.com.pl##footer .iconsBottom a:not(:last-child)
 atrium-biala.pl,atrium-ch.pl,atrium-copernicus.pl,atrium-gama.pl,atrium-kasztanowa.pl,atrium-koszalin.pl,atrium-molo.pl,atrium-mosty.pl,atrium-plejada.pl,atrium-reduta.pl,atrium-targowek.pl,warszawa.promenada.com#?#section > .container-fluid:has(> h2:has-text(Instagram))
 atriumshop.eu,bejbi.eu,bestagro.eu,bombkichoinkowe.com,czterylapysklep.com,diagcar.eu,e-opakowania.info,kraftdele.info,motoklinika.com,shopsisters.eu,sklep.kajakiem.info,spacetronik.eu,urzadzenia-fiskalne.com###facebook_block
 atriumsystem.eu##.box-social-media.box
+attackshark.pl##.social-media li:has(a:not([href*="attackshark.com/"], [href*="whatsapp.com/channel"], [href^="mailto:"]))
 atthost.pl,intar.pl,plantini.pl,tvrepublika.pl,villa-pl.com##.social-menu
 auchan.pl##.footer-social-blocks > div > div > div:first-child
 auchan.pl##.social-sharing-list:has(span[data-link="#share-whatsapp"])
@@ -1624,7 +1626,7 @@ australiangoldshop.pl###formNewsletterFooter > div:first-child > h3
 australiangoldshop.pl##.list-contact li:has(a[href*="instagram.com/"])
 australiangoldshop.pl##.list-contact li:has(a[href*="messenger.com"])
 austria.info##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="pinterest.com"], [href*="tiktok.com"], [href*="youtube.com"])
-auta-wesele.pl,filmy-wesele.pl,fotograf-wesele.pl,muzyka-wesele.pl##.ggl
+auta-wesele.pl,filmy-wesele.pl,fotograf-wesele.pl##.ggl
 autakrajowe.com.pl###youtubeBox
 authority.com.pl##.cb24-messenger-widget
 authority.com.pl##div[style*="fixed"][style*="border-radius"]:not([class], [id]):empty
@@ -1671,7 +1673,7 @@ avanti24.pl##a[title="Avanti na Instagramie"], a[title="Avanti na Facebooku"]
 avanti24.pl##button[aria-label*="na Facebook"]
 avanti24.pl##button[aria-label*="na Instagram"]
 avanti24.pl##footer a[href*="facebook.com/avanti"]
-avanti24.pl,bankier.pl,bartfan.eu,bezpiecznydzieciak.pl,bryla.pl,centrumrolnictwa.pl,czerwona-skarbonka.pl,czescidobmw.pl,czterykaty.pl,dbamyobramy.pl,dekolo.pl,diabelzpudelka.pl,domar.biz.pl,dyskusje24.pl,dzwoni.info,edziecko.pl,eko-asklepios.pl,fankakodowania.pl,funduszeue.wzp.pl,gazeta.pl,genetico.pl,global4net.com,haps.pl,hulajnet.pl,icdauto.com,iqhost.pl,kioskpolis.pl,korekto.pl,ktomalek.pl,ladnydom.pl,lastrada.eu,lekarzebezkolejki.pl,mbwesolek.pl,medianauka.pl,miastomyszkow.pl,ministerstwogadzetow.com,mobilnepodreczniki.pl,mokka.pl,moto.pl,multimetro.pl,olika.com.pl,otomoto.pl,pergo24.pl,podarujwigilie.pl,podroze.gazeta.pl,salve.pl,selgros24.pl,shebang.pl,sklepelektryka24.pl,smakistyl.pl,solvano.pl,speckable.pl,sport.pl,studiooptyczne.tychy.pl,tokfm.pl,transfery.info,trofeasportowe.com,tvonline.vectra.pl,urlop.pl,viennalife.pl,woopauto.com,zenwire.eu##footer a[href*="facebook.com/"]
+avanti24.pl,bankier.pl,bartfan.eu,bezpiecznydzieciak.pl,bryla.pl,centrumrolnictwa.pl,czerwona-skarbonka.pl,czescidobmw.pl,czterykaty.pl,dbamyobramy.pl,dekolo.pl,diabelzpudelka.pl,domar.biz.pl,dyskusje24.pl,dzwoni.info,edziecko.pl,eko-asklepios.pl,elfashop.pl,fankakodowania.pl,funduszeue.wzp.pl,gazeta.pl,genetico.pl,global4net.com,haps.pl,hulajnet.pl,icdauto.com,iqhost.pl,kioskpolis.pl,korekto.pl,ktomalek.pl,ladnydom.pl,lastrada.eu,lekarzebezkolejki.pl,mbwesolek.pl,medianauka.pl,miastomyszkow.pl,ministerstwogadzetow.com,mobilnepodreczniki.pl,mokka.pl,moto.pl,multimetro.pl,olika.com.pl,otomoto.pl,pergo24.pl,podarujwigilie.pl,podroze.gazeta.pl,salve.pl,selgros24.pl,shebang.pl,sklepelektryka24.pl,smakistyl.pl,solvano.pl,speckable.pl,sport.pl,studiooptyczne.tychy.pl,tokfm.pl,transfery.info,trofeasportowe.com,tvonline.vectra.pl,urlop.pl,viennalife.pl,woopauto.com,zenwire.eu##footer a[href*="facebook.com/"]
 avanttecno.com##.footer-some
 avast.com##.social-icons > a.bi-link:nth-child(-n+5)
 avatec.pl###footer > div > div > div > .text-right
@@ -1701,7 +1703,7 @@ az.pl##div.o-page-footer__column:nth-of-type(3) > ul.o-footer-list:first-of-type
 azbudownictwo.com##.footer-contact__social-item
 azet.net.pl###box_wce_headerinfo > div > a
 azet.net.pl###box_wce_headerinfo > p > a
-azjanatalerzu.pl##.footer_social_media
+azjanatalerzu.pl,sunew.pl##.footer_social_media
 azjatyckibazar.com###footer > div.col-sm-no-pd.col-sm-4:nth-of-type(3)
 aztecas.eu##.stopka > div[class*="stopka2"] > a:not([href$="/feed/"])
 azure.microsoft.com##div[id^="socialfollow-"] a[href]:not([href*="app"])
@@ -1762,8 +1764,12 @@ bankbps.pl#?#.uk-section .uk-panel span:has-text(Znajdziesz nas też)
 bankbps.pl,silesiabank.pl##span[uk-icon*="facebook"]
 bankier.pl##.m-social-bar > div[class*="social"]:not([class*="comment"])
 bankier.pl##.o-social-media-footer-box__links
-bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,sport.pl,tokfm.pl,transfery.info##.navigation-lists__link[href*="facebook.com/"]
-bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,sport.pl,tokfm.pl,transfery.info##footer a[href*="facebook.com/gazetapl"]
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,grillgarden.pl,haps.pl,mobilet.eu,moto.pl,pl.y8.com,plotek.pl,sport.pl,tokfm.pl##.follow-us
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,plotek.pl,sport.pl,tokfm.pl##.footer_middle_links > li > [href^="https://www.facebook.com/"]
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,plotek.pl,sport.pl,tokfm.pl##.likepage, .quizModule-sociall
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,plotek.pl,sport.pl,tokfm.pl##.mainMenu a[href*="facebook.com/"]
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,plotek.pl,sport.pl,tokfm.pl,transfery.info##.navigation-lists__link[href*="facebook.com/"]
+bankier.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,gazeta.pl,haps.pl,moto.pl,plotek.pl,sport.pl,tokfm.pl,transfery.info##footer a[href*="facebook.com/gazetapl"]
 bankmillennium.pl##.footer__bottom .footer__bottom--icon-links > a:not([class*="goodie"])
 bankmillennium.pl##.footer__bottom--icon-links > li:nth-child(n+2)
 bankmillennium.pl##.news-social
@@ -1855,7 +1861,7 @@ beskidzka-akademia.pl##.footer-medium .contact-us-widget
 beskidzkie.com##.et_pb_row_1-4_1-2_1-4.et_pb_row_fullwidth.et_pb_row_9.et_pb_row
 bestbody.com.pl##.tab-facebook
 bestpolisa.pl###right .module:has(a[href*="facebook.com/"])
-bestuneplichta.pl,karolinazielonko.pl##.element-social-inner-wrap
+bestuneplichta.pl,karolinazielonko.pl,tarkawdrodze.pl##.element-social-inner-wrap
 beszamel.se.pl##.abs-social, .footer-icons
 bet-at-home.com##.teaser-social-media
 beta.speedtest.net##a[href*="twitter.com/speedtest"], a[href*="facebook.com/teamookla"]
@@ -1866,7 +1872,12 @@ bettingexpert.com##.columns.medium-3:first-of-type
 bezbiku.info##a.header_soc_icon
 bezbiku.info,skycashdlafirm.com##.footer_soc_icon
 bezdroza.pl,dlabystrzakow.pl,ebookpoint.pl,onepress.pl,sensus.pl###social a:not([href*="rss."])
+bezglutenowamama.pl##.bm_insta-list
+bezglutenowamama.pl##.bm_section-title-center:has(+ .bm_insta-list)
+bezglutenowamama.pl##.bm_top a[href*=".com/"]
+bezglutenowamama.pl##footer .bm_col4
 bezlitosne.pl,bezux.pl##.c-social-link--fb
+bezmiesnymiesny.pl##.fx-social-media
 bezmiesnymiesny.pl##.instagram-gallery-carousel-item > div.instagram-gallery-row > .instagram-gallery-widget-item > figure:hover > figcaption
 bezmiesnymiesny.pl##div > .shb-icon-facebook.shb-icon, div > .shb-icon-instagram-circle
 bezpieczenstwo.chorzow.eu,inpostpay.pl##.social--list
@@ -2025,6 +2036,7 @@ bliskopolski.pl##.sub-navigation
 blizejprzedszkola.pl##a .fa-facebook-f.fab
 blockchain.com##a[href*="twitter.com/blockchain"], a[href*="linkedin.com/company/blockchain/"], a[href*="facebook.com/blockchain/"]
 blockchain.com##div[class^="Footer__SocialLinksWrap"]
+blog-daneosobowe.pl##.socialmedia li:has(a:not([href*="podcasts"]))
 blog-daneosobowe.pl,ekorekta24.pl,niezlasztuka.net,sprawyzdrowia.pl##.nksub_socialbar
 blog.aboutamazon.pl##li.PageHome-headerLinks-item
 blog.avast.com##.follow h2
@@ -2102,6 +2114,7 @@ bok.polsatbox.pl##.footer .insideContainer > div:nth-child(2) > div:nth-child(2)
 bolec.info##table.tlo0:first-of-type > tbody > tr:nth-of-type(10) > td:nth-of-type(2)
 boleslawiec.tv##.sidebar > div.widget.row:nth-of-type(3)
 boleslawiec.tv,bydgoszcz.com,eluban.pl,halogorlice.info,jaw.com.pl,koscierzyna24.info,lokalna.news,lokalna24.pl,lokalnatelewizja.pl,narew.info,naszrynek.pl,olesnica24.com,regatv.pl,sandomierztv.pl,slubice.tv,starachowice.pl,telewizjazary.pl,truso.tv,tv-kwidzyn.pl,tvmaster.eu,tvmorag.pl,wielicka.tv,zachodniopomorska.tv##.social > li:not(.rss)
+bolimnieweb.pl##footer a[href*=".com/"]:is([href*="instagram.com"], [href*="linkedin.com"])
 bolix.pl#?#.contact-info-box > .__content > p:has-text(Śledź nas)
 bolt.eu###footer .float-md-right a > img
 bolt.eu##.icon-facebook-with-circle
@@ -2332,6 +2345,7 @@ cdaction.pl##footer > div:nth-child(2) > div:nth-child(2) > div:first-child > di
 cdax.pl##p:nth-of-type(4)
 cdp.pl##.fmenu-col.col4
 cdprojekt.com###menu-footer-social > li[id][class]:nth-of-type(-n+4)
+cebit.pl##.ikony-sc
 cede.pl###tweeter
 cegla-klinkier.pl##.buy_box_socials
 celebration-productions.com##.social-navigation
@@ -2409,6 +2423,7 @@ chemik-police.com##.youtube-cta
 cheryplichta.pl##.et_pb_group_1_tb_footer
 chevan.pl##footer > div > div.text-center:first-of-type
 chili24.pl##.fixedIcons a[href*=".com/"]
+chili24.pl##.site-footer-inner a[href="https://wa.me/881544544"]
 chili24.pl##:is(header, footer) .module:has(a[href*="facebook.com/"])
 chillizet.pl##.share > .messanger.button, .like__us, #main-footer p.text-align__center.uppercase.footer__title
 chimmo.pl##a.footer-icon
@@ -2485,7 +2500,7 @@ classen.pl##.choosing-tile__socials-container
 claudia.pl##.sidebar-box-social-icon.sidebar-box
 claudia.pl#?#.col-12 > h3:has-text(Zainspiruj się)
 claudia.pl,webcamera.pl##.instagram-box
-clean360.pl,emedyczny.com,nerro.sklep.pl,skleppodlaskachata.pl,sugarcubes.pl##.c-social-icons
+clean360.pl,e-podonails.com,emedyczny.com,nerro.sklep.pl,skleppodlaskachata.pl,sugarcubes.pl##.c-social-icons
 cleangang.pl##a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="tiktok.com"]):has(> button > img)
 clickmeeting.com##.event-presenter-frame .social
 clickmeeting.com##.room-footer .social
@@ -2616,7 +2631,7 @@ crowdmedia.pl,performance360.pl##.herald-soc-nav
 cryptoprofit.pl###sidebar > #media_image-7 > a > img, .left-slider.featured-area > #sidebar > .widget > a > img
 cryptoprofit.pl##.coin-facebook, .coin-twitter, .coin-reddit
 cryptoprofit.pl##.coin-telegram
-cryptoprofit.pl,darlowo.pl,eanaliza.pl,emito.net,haechishop.pl,hotto.pl,miedzlegnica.eu,moraj.pl,murapol.pl,polmotor.pl,prnt.sc,przepisyjoli.com,stilord.pl,strimeo.tv,uni.wroc.pl,wege-warszawa.pl,zgred.pl,zielonysklep.com##.header-social
+cryptoprofit.pl,darlowo.pl,eanaliza.pl,emito.net,gigabula.pl,haechishop.pl,hotto.pl,miedzlegnica.eu,moraj.pl,murapol.pl,polmotor.pl,prnt.sc,przepisyjoli.com,specialspace.pl,stilord.pl,strimeo.tv,uni.wroc.pl,wege-warszawa.pl,zgred.pl,zielonysklep.com##.header-social
 cs-harnas.pl###ipsLayout_socialMedia
 csgo-skins.com###fb-page-button
 csi.pl##footer a[href*=".com/"]:is(a[href*="facebook.com"], a[href*="linkedin.com"], a[href*="youtube.com"])
@@ -2836,6 +2851,7 @@ delikatesy.pl##.ft_item:nth-of-type(3)
 delikatesyazjatyckie.pl###panel2
 delikatesyemis.pl##.footer-col > .title:has(+ .social-footer)
 delimano.pl,dormeo.pl,topshop.pl,walkmaxx.pl##.fn-social, .fnSocial
+delkom.pl##.socialMediaLink
 dell.com##.social-sharing-icon
 dellpoint.pl##.userfooter > .row > p > a
 delphiautoparts.com###block-footersociallinks
@@ -3076,7 +3092,7 @@ doz.pl##.mobile-links__social
 doz.pl##.social--right.social
 doz.pl##div.footer__col:nth-of-type(6)
 dpd.com##div[id^="dpd_social_accounts_"]
-dps-systems.pl##.widget-social-media
+dps-systems.pl,port-zdrowia.pl##.widget-social-media
 dragon-survival.eu,prawokonsumenckie.pl##footer > div > div > div:nth-of-type(4)
 drama-online.pl,economico.pl,miejscawewroclawiu.pl,naszglospoznanski.pl,tarnow.ikc.pl##.widget_facebook
 dre.pl##.copy__socials
@@ -3173,11 +3189,20 @@ dzielnica15.krakow.pl###header-menu-primary__item-1818
 dziendobry.tvn.pl##li > a[href*=".com/"]:is([href*="facebook.com"], [href*="twitter.com"], [href*="instagram.com"], [href*="tiktok.com"])
 dziennik-polityczny.com###dz-button-follow-us
 dziennik.com##.icon-twt
-dziennik.pl##.blog-share-button__dropdown-title
-dziennik.pl#?#button.blog-share-button__dropdown-button:not(:has(> span:has-text(Skopiuj link)))
-dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl##.fbButtonObserve
-dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl##.widget-fbLike-box
-dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,programtv.onet.pl##.social.button
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.blog-share-button__dropdown-title
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.buttonShare
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.fbButtonObserve
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.headerButtons[href*="youtube.com/"]
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.social-container > .button:not(.googleNewsBtn)
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.socialListFooter
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##.widget-fbLike-box
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##a[href*="facebook.com/"][title="Obserwuj"]
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##a[href*="facebook.com/gazetaprawnapl"], a[href*="twitter.com/gazetaprawnapl"], .iconSocial, .socialIco
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##button + a[href*="youtube.com/"], ul > li > a[href*="youtube.com/"]
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="x.com"], [href*="youtube.com"])
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl#.subscribeButtonLink[href*="youtube.com/"]
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl#?#button.blog-share-button__dropdown-button:not(:has(> span:has-text(Skopiuj link)))
+dziennik.pl,forsal.pl,gazetaprawna.pl,ikomunikaty.pl,infor.pl,steamcommunity.com,steampowered.com##footer a[href*="bsky.app/"]
 dziennik.walbrzych.pl,fabrykatanca.pl,globenergia.pl##.fa-youtube-square
 dziennikbaltycki.pl,dzienniklodzki.pl,dziennikpolski24.pl,dziennikwschodni.pl,dziennikzachodni.pl,e-ogrodek.pl,echodnia.eu,expressbydgoski.pl,expressilustrowany.pl,gazetakrakowska.pl,gazetalubuska.pl,gazetawroclawska.pl,gk24.pl,gloswielkopolski.pl,gol24.pl,gp24.pl,gra.pl,gratka.pl,gs24.pl,i.pl,kurierlubelski.pl,motofakty.pl,naszahistoria.pl,naszemiasto.pl,nekrologi.net,nowiny24.pl,nowosci.com.pl,nto.pl,polskatimes.pl,pomorska.pl,poranny.pl,regiodom.pl,sportowy24.pl,strefaagro.pl,strefabiznesu.pl,strefaedukacji.pl,stronakobiet.pl,stronakuchni.pl,stronapodrozy.pl,stronazdrowia.pl,telemagazyn.pl,to.com.pl##.atomsNavigationFooterSocialmedia__button :is(a, svg)
 dziennikbaltycki.pl,dzienniklodzki.pl,dziennikpolski24.pl,dziennikwschodni.pl,dziennikzachodni.pl,e-ogrodek.pl,echodnia.eu,expressbydgoski.pl,expressilustrowany.pl,gazetakrakowska.pl,gazetalubuska.pl,gazetawroclawska.pl,gk24.pl,gloswielkopolski.pl,gol24.pl,gp24.pl,gra.pl,gratka.pl,gs24.pl,i.pl,kurierlubelski.pl,motofakty.pl,naszahistoria.pl,naszemiasto.pl,nekrologi.net,nowiny24.pl,nowosci.com.pl,nto.pl,polskatimes.pl,pomorska.pl,poranny.pl,regiodom.pl,sportowy24.pl,strefaagro.pl,strefabiznesu.pl,strefaedukacji.pl,stronakobiet.pl,stronakuchni.pl,stronapodrozy.pl,stronazdrowia.pl,telemagazyn.pl,to.com.pl,wspolczesna.pl##.atomsArticleFootTools__icons
@@ -3278,14 +3303,13 @@ e-testynaprawojazdy.pl,hd-opinie.pl##.fanpage
 e-timberland.pl##.b-footer_infoLink
 e-tlumacze.net,hasco-lek.pl##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="youtube.com"])
 e-vasco.pl##.facebook-box-slider
-e.tm.pl##.fa-facebook-f.brands.icon
-e.tm.pl##.fa-twitter.brands.icon
 ea.com##ea-social-links
 eanaliza.pl##.footer-nav-title:has(~ .footer-social)
 earlymath.pl##aside > div:nth-of-type(3) > a > img
 easyeko.pl##.footer3_social-list
 eataway.com###footer > .container > .row > div:nth-of-type(4)
 eau-thermale-avene.pl,tme.eu##.c-footer__social-icons
+ebikeintelligence.pl##.contact-links a[href*=".com/"]
 ebilet.pl##.eb-footer__copyright-and-social > div > a:not([href="/newsletter"])
 ebizpro.pl##.contact-block--footer.contact-block
 ebratek.pl,eplaster.pl,pizzeriaubatmana.pl##.facebook-right
@@ -3326,7 +3350,6 @@ edunews.pl##.customja-social > a:not([href*="/aktualnosci"])
 edunews.pl##.moduleja-social h3
 eduvulcan.pl###information-clause-link
 eduzabawy.com##.et_social_sidebar_networks
-edziecko.pl,gazeta.pl,grillgarden.pl,haps.pl,mobilet.eu,moto.pl,pl.y8.com,sport.pl##.follow-us
 ee.pw.edu.pl##.menu-item.fb-link
 ee.pw.edu.pl,foodarea.pl,kruczek.pl,paweltkaczyk.com,piu.org.pl,swiatlowodotwarty.pl,zdgtor.pl##.menu-item a[href*="linkedin.com/"]
 eecpoland.eu##.page-header > .pageWidth > .wrap > .right > ul > li
@@ -3458,7 +3481,7 @@ enel.pl###footer div.column.col-auto:nth-of-type(4) h4
 enel.pl##.fb-info
 enelsport.pl##div.page:nth-of-type(2) > div.width-25.column:nth-of-type(3), .quick-insta, .quick-fb
 enerad.pl##.nav-social-icons
-enerad.pl,fashionbiznes.pl,pizzeria-alforno.pl,psycholog-pisze.pl,revouninstaller.com,smbieluch.pl,status.eset.com,store.epicgames.com##.footer-social-icons
+enerad.pl,eset.com,fashionbiznes.pl,pizzeria-alforno.pl,psycholog-pisze.pl,revouninstaller.com,smbieluch.pl,store.epicgames.com##.footer-social-icons
 energylandia.pl##.el-social-footer, .floating-facebook-button
 enfamil.pl##.float-app:nth-of-type(3), .float-fb:nth-of-type(4)
 enger.pl##.elementor-widget-heading + .elementor-widget-icon-list:has(a[href*="facebook.com/"])
@@ -3506,7 +3529,11 @@ erzeszow.pl###icons-top a[href*="facebook.com/Rzeszow" i]
 esaliens.pl###footer div.col-sm-3.col-xs-6:nth-of-type(4)
 escspot.pl##.header-social-inner-wrap
 eset.com###content-flsocial
+eset.com###useful_pages a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="youtube.com"])
 eset.com##.nav-social-profiles
+eset.com##.social-icon:not(.social-icon-rss)
+eset.com##.social-icons:not(:has(.social-icon-rss))
+eset.com##header ~ div a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="youtube.com"])
 esg.erste.pl,maciej.je##.social-media-links
 eshop.wurth.pl###footer.footer div.row:first-of-type > div:nth-of-type(3)
 esize.me##.footer_section--sm
@@ -3561,6 +3588,7 @@ eulerhermes.pl###ICI-footerSocial, .ICI_linkedin, .ICI_google, .ICI_youtube
 euractiv.pl##.sharect
 euro26.pl###fbLikeright
 euro-cart.eu,ztm.waw.pl##.page-social-media
+euro.com.pl##.product-intro__social-proof
 euro.com.pl,oleole.pl##.footer-contact__socials
 eurobank.pl##.last.f-div > .bold
 eurobus.pl#?#.text-center.sp-column:has-text(LAJKUJ)
@@ -3705,8 +3733,6 @@ farmexpert.pl###farmexpert_socials_icons
 farmtrac.pl###dolacz-do-spolecznosci
 farmtrac.pl##.kac-sm-panel.social-side-bar > li:nth-of-type(-n+2)
 fartuchyochronne.pl,metropolia-torunska.pl###slide-box-fblike
-fasardi.com##.cdz-social-listing > .email { float: right !important }
-fasardi.com##.cdz-social-listing > li:not(.email)
 fashionpost.pl##.soc > li:not(:nth-of-type(4)) > .ir:not(.ico_search)
 fashyas.com##footer .list-inline
 fast.com###share-on-facebook-link
@@ -3743,7 +3769,6 @@ fhoval.pl###social-box-fixed.social-box-fixed
 fiberhost.com##.m-footer__socials-link
 fiberm.pl###stopka-kontrolka-75 > div:nth-child(3)
 fielmann.pl##footer > div:nth-child(2) > div:nth-child(2) > div:first-child > div:nth-child(3) > div:first-child > div:nth-of-type(n+9):nth-of-type(-n+10)
-fifek.pl###float_facebook_box
 fiftyfiftyconcept.pl##.mkdf-social-icons-group-widget
 fiftyfiftyconcept.pl,polska-ie.com##.mkdf-blog-single-share
 fight24.pl##div:nth-of-type(3) > h2:first-of-type
@@ -3863,7 +3888,10 @@ foodcare.pl##.icons__helper
 foodex24.pl##.network-link--allegro.network-link
 foodex24.pl##.network-link--facebook.network-link
 foodex24.pl##.network-link--instagram.network-link
+foodfakty.pl##.d-slide-card-footer
 foodfakty.pl##.m-in-button
+foodfakty.pl##.shares-list > .one-share:not([data-action="share-email"], [data-action="share-whatsapp"], [data-action="share-copy-link"])
+foodfakty.pl##.shares-list > .one-share[data-action="share-whatsapp"]
 foodjobs.pl###tw-slider, #li-slider
 foodsbrothers.pl##.nt-social
 foodsbrothers.pl##.type_instagram.footer__top > div > .container > .row > div:nth-child(2)
@@ -3891,8 +3919,6 @@ forpsi.pl###main-footer .subitem > h3
 forpsi.pl###newsSlider .newsContainer > header
 forpsi.pl##.new-icons-footer a:not([href*="maps."])
 forpsi.pl##.subscribeInside
-forsal.pl##.buttonShare
-forsal.pl##.subscribeButtonLink[href*="youtube.com/"]
 forte.com.pl###forte-new-social-menu
 forte.com.pl##.instagram_contenerm, .linked_in_contener
 fortnitepolska.pl,overwatch.pl,polscygracze.pl##.mks_button_small
@@ -4058,7 +4084,6 @@ gazeta-fotograficzna.org##.footer > a:nth-of-type(-n+2)
 gazeta-mosina.pl###short_code_si_icon > a:not([href*="/rss"])
 gazeta-olawa.pl#?#.vc_row-fluid.wpb_row.vc_row > .vc_column_container.wpb_column:has-text(ZNAJDŹ NAS)
 gazeta-optyka.pl##div.grid-v.width100.grid-box:nth-of-type(4) > .deepest.mod-box.module
-gazeta.pl##.mainMenu a[href*="facebook.com/"]
 gazetabaltycka.pl##.share > ul > li:nth-of-type(-n+12)
 gazetacz.com.pl##.nav-link > .fa-facebook-f.fab
 gazetajurajska.pl###menu-follow-us
@@ -4070,9 +4095,6 @@ gazetamikolowska.eu,telewizjapiotrkow.pl##.jslikeboxsidebarinner
 gazetaolsztynska.pl###header div.btn-wrapper:nth-of-type(2)
 gazetaolsztynska.pl##.footer > .foot-right
 gazetapowiatowa.pl##.box-author
-gazetaprawna.pl##.social-container > .button:not(.googleNewsBtn)
-gazetaprawna.pl,ikomunikaty.pl##.socialListFooter
-gazetaprawna.pl,ikomunikaty.pl##a[href*="facebook.com/gazetaprawnapl"], a[href*="twitter.com/gazetaprawnapl"], .iconSocial, .socialIco
 gazetaspoleczna.pl##.right > li:nth-of-type(3)
 gazetasredzka.pl#?#div.box > h3:has-text(Facebook)
 gazetka.be##a[href*="facebook.com/Gazetka.be"]
@@ -4132,6 +4154,7 @@ genius.com##button[aria-label="Post this Song on Facebook"]
 genius.com##button[aria-label="Tweet this Song"]
 genius.com##div[class*="AnnotationShareButtons_"] * > button[class*="ShareButton"]
 genius.com##div[class^="SocialLinks__Container-"]
+geoforum.pl##[class*="icons"] a[href*=".com/"]
 gerardroofs.pl##footer .text-align-right.col-sm-12
 gerda.pl##.in.icon, .li.icon
 gerdex.com.pl###social > #fbpage
@@ -4153,6 +4176,7 @@ gielda.furgonetka.pl##a[class*="svg-social-"].footer-menu-svg:not([class*="slide
 gieldaklasykow.pl###text-22
 gieldamotoryzacyjna.pl,gsgs.pl,krainazabawek.com.pl,sklepylemar.pl,virtualmedia.pl,viwamebel.com,wodociagi.debickie.pl##header a[href*="facebook.com/"]
 gieldarolna.pl##footer .left > .inline > li > a > img
+gigabula.pl##.footer-scroll
 gih.grajewo.pl###bip
 gim7olsztyn.ehost.pl##.sidebar2 > .Block:nth-of-type(2)
 ginlong.com##.s4 > .bdsharebuttonbox2
@@ -4162,6 +4186,7 @@ girlonboard.pl##.link_socials
 girya.com.pl##.modal-body .product_ref, a[href*="facebook.com/giryafitness/?fref=ts"], div.copy.container-fluid:nth-of-type(2) > .container > div.text-center.col-xs-12.col-md-6:nth-of-type(2)
 gitd.gov.pl##div.footer-row.row > div.col-lg-6.col-md-6:nth-of-type(2), #footer-social-icons, #side-social-icons
 github.blog##footer ul li a[data-ga-click*="Blog, go to"][data-ga-click*="resources footer"]:not([data-ga-click*="to github's" i])
+github.com##div[class^="socialAndLocale_"] a:not([href*="github.com/"])
 github.com##ul[class*="SocialLinks-module__list_"] a[href]:not([href*="github.com/"])
 githubstatus.com##nav[aria-label="GitHub's Social Media Links"] li:not(:has(a[href*="github.com/"]))
 give.thunderbird.net##.footer-links__header
@@ -4171,6 +4196,7 @@ gksjastrzebie.com##.sppb-addon-social-media
 gkstychy.info###twitter
 gkstychy.info##.sm > li
 glamour.pl##.share-result .socializer-facebook
+glarysoft.com##div.foopart:nth-of-type(5) > :nth-child(-n+2)
 glas-hit.pl###linki a img
 gliwice.eu###block-block-124 > p
 global4net.com##.footer a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"])
@@ -4278,6 +4304,8 @@ gorno.pl##.menu-wysuwane-1-poziom > li:nth-of-type(6)
 gorskiedomki.pl##.rev_slider_wrapper a[href*="facebook.com/borszowka"]
 gorteks.com.pl##.menu_buttons_sub
 goryiludzie.pl##.field-name-field-website, #left-panel, .columns.eight
+gosc.pl##.footerContent > ul > li:has(> .fotterSocial)
+gosc.pl##.fotterSocial
 gosetti.pl##.ion-logo-facebook
 goshico.com##.footer-top > .container > .row > div.col-sm-4:nth-of-type(3)
 gosnet.pl##a[href*="facebook.com/Gosnet"] > img
@@ -4330,7 +4358,6 @@ green-fields.pl##.gf-social-media
 green-news.pl###footer .items-center a[href*=".com/"]
 greencanoe.pl##.fa-heart, .widget_cookbook_facebook
 greencell.global##.al-footer-social
-greenfire.com.pl##.sh-social-share-button
 greenpoint.pl###st_advanced_ma_24
 greenpolska.com###secondary > #fbw_id-2
 greenstretch.eu##.footer__social-wrap
@@ -4479,7 +4506,6 @@ hellozdrowie.pl##.fbCount
 hellozdrowie.pl##.single-post-side-shares-title
 hellozdrowie.pl##.wrapSocialBox
 help.docplanner.com##.kb-footer__social
-help.eset.com###useful_pages a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="youtube.com"])
 help.hbomax.com##.FooterSocialLink
 help.hbomax.com##.share > .facebook-btn
 helpx.adobe.com,histmag.org,mojeppk.pl##a[href*="twitter.com/share"]
@@ -4728,7 +4754,6 @@ infogram.com##a[href*="linkedin.com/company/infogram"]
 infogram.com##a[href*="twitter.com/infogram"]
 infoplanet.pl##.aside-header
 infoplanet.pl##.left-fixed, .footer-fanpages, .footer-header
-infor.pl##.headerButtons[href*="youtube.com/"]
 inforfk.pl###facebookFixed
 inforlex.pl,interaktywnapolska.pl##.follow
 informacja-turystyczna.starachowice.eu##.item-440:has(> a[href*="youtube.com/user/umstarachowice"])
@@ -5061,14 +5086,9 @@ katarzynachudy.pl##.standard-footer__instagram-link
 katarzynachudy.pl##.standard-footer__instagram-text-wrapper
 katolicka.pl###block-block-24, .view-footer
 katoobywatel.katowice.eu##.fw__widget--social
-katowice24.info###webshareapiButton
 katowice24.info##.bottom-bar:not(.bottom-bar--scrolled):has(.go-back__link)
 katowice24.info##.share__social--mobile:has(#webshareapiButton)
 katowice24.info##li.share__social:has(> a[href*="://"])
-katowice24.info#@#.rst-list-social > li:nth-of-type(-n+3)
-katowice24.info#@#.rst-list-social:not(:has(a[href*="rss"], a[href*="feed"]))
-katowice24.info#@#.widget_social .ss_social li:has(.facebook, .twitter, .utube)
-katowice24.info#@#.widget_social h3
 katowice.eu###znajdznas
 katowice.eu##.footer .linki
 katowice.eu,korbasowydwor.pl##.social > a
@@ -5091,6 +5111,7 @@ kazimierzdolny.pl##.mb--sm.tupper.header--sm.header--clean.header, .icon-gplus.l
 kb.pl##footer .grid-col:nth-of-type(4)
 kb.pl##nav .facebook
 kbw.gov.pl,pkw.gov.pl##.availability_social_box > ul > li:nth-of-type(n+3):nth-of-type(-n+5)
+kebabyumyum.pl##.col_last:has(.social-icon)
 keen.pl##.footer_contact__socials
 keepandroidopen.org###share > .closing-cta
 keepandroidopen.org###share > div
@@ -5665,7 +5686,6 @@ loczek.pl,sklepmedyczny.com.pl##.widget_social_media_widget
 lodzkie.pl##.jj_sl_custom3
 log4.pl###topContent > a[href*="facebook.com/logistyczny4/"]
 logilink.com##div.div33:nth-of-type(2):has(a[href*="facebook.com/2direct.logilink"])
-login.eset.com##header ~ div a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="youtube.com"])
 logitech.com##.footer-bar-socials > .social-links + svg
 logitechg.com##.pangea-social-icons
 logitechg.com,rodzice.pl##.footer-social-links
@@ -5764,8 +5784,8 @@ maclife.pl##.footer-own
 macpaw.com##.-social.footer-col > :not(.footer-lang)
 macris.com.pl###nav-fb
 macuga.pl##.contact-item:has(.lni-facebook)
-maczfit.pl##.footer-bottom__socials
 maczfit.pl##.socials-navbar
+maczfit.pl,missisleepy.pl##.footer-bottom__socials
 madameedith.com##.bottom h6 span > *
 madameedith.com##.top-social a:not([href*="feeds.feedburner.com"])
 madarbaby.pl##.box_custom:has(table img[src="/public/assets/yt2.jpg"])
@@ -5817,6 +5837,8 @@ maltec.pl,warsawdowntown.pl##.footer_top
 maluchy.pl##.lineFB
 maluchy.pl##.sekcja_dark > div:first-child:has([src="/szablon/share.png"])
 maluchy.pl#?##right-column > div.best_photo.widget:has-text(Fanpage)
+maluje.pl##.mx_seo__socials
+maluje.pl##.mx_top-links__rightcol a[href*=".com/"]
 malwarebytes.com##.close-soc
 mam-fach.info###__next > main ~ div[class*="bg-yellow"] p:last-child a[href*=".com/"]
 mam-serce.org##.ms-icon-social-media
@@ -5878,6 +5900,7 @@ marley.de##.site-footer-block-social-accounts
 marokosklep.com###bar_fb
 marokosklep.com###bar_in
 marokosklep.com###bar_yt
+mars.com##.coh-style-social-links
 marta-gotuje.pl###menu-navigation .pipdigicons-instagram, #menu-navigation .pipdigicons-pinterest, .pipdig_widget_facebook
 marthome.pl###footer #box_1
 martingreen.pl##.header-top-right__social
@@ -6179,6 +6202,7 @@ mlynnet.pl##footer div:nth-of-type(3)
 mma.pl##.site-footer__fb
 mmiur.com##.ytimg
 mmorpg.org.pl##footer a[href*=".com/"][title]
+mmorpg.org.pl##nav:has(div[class*="SocialsWrapper"])
 mmp24.pl##li.social-item-nav.nav-item:not(:nth-of-type(3))
 mmpk.info##.social-links > li:not(.rss)
 mng.gda.pl##section.section-opaque > .container-vertical-middle.container-fullwidth > .vertical-middle.row > div.small-screen-default.text-center.col-md-4:nth-of-type(-n+3)
@@ -6547,6 +6571,7 @@ nerina2.pl##footer .contact-info > address:nth-of-type(3)
 nespresso.com##.ProductDetailsSocialMedias__list
 nestbank.pl##.copyright > ul > li > a > img
 nestle.media.pl##.socialNetwork
+nestlehealthscience.pl##.socials_fb
 netatmo.com##footer a[href*=".com/"]:is([href*="instagram.com"], [href*="facebook.com"], [href*="linkedin.com"], [href*="x.com"], [href*="youtube.com"])
 netbiel.pl##.smartlib-horizontal-list.smartlib-layout-list > li > a
 netcredit.pl##footer > .container > .row > div.mt-3.col-md-3.col-12:nth-of-type(2)
@@ -6879,6 +6904,7 @@ open.spotify.com##nav a[href*=".com/"]:is([href*="instagram.com"], [href*="twitt
 opera.com##.footer__follow-label
 opera.com##.footer__social-icons
 opera.com##.simple-footer__follow-container
+opieka.farm##.kanaly > :not(.bez-sep)
 opineo.pl##.fl:nth-of-type(3), .mt10.fh5
 opineo.pl##.footer__links-social
 opiniodajnia.pl##.contact > .button:nth-of-type(2)
@@ -6898,6 +6924,7 @@ optyk.klodzko.pl##.instagm
 optykwnecie.pl##.whatsappchat-anchor
 optymalnewybory.pl##.main-navigation__social
 oracle.com##.cw21social
+oracle.com##.su02social
 oralb.pl##.ob-follow-us-desktop
 oralb.pl##.ob-follow-us-mobile
 order.surfshark.com##footer a[href*=".com/"] > img[src^="data:image/svg"]
@@ -7096,6 +7123,8 @@ pcworld.pl##.navbar-right.navbar-nav.nav li.nav-item:nth-of-type(3)
 pdftoimage.com###like-it
 pe.szczecin.pl##.social-icons-f > .fa-facebook-f
 pec-pruszcz.pl###slogan a[href*="facebook.com/"]
+pecetowicz.pl##a[aria-label^="Follow Pecetowicz on "]
+pecetowicz.pl##span[data-ipscopy] + hr
 pecetowicz.pl#?##secondaryFooter .ipsGrid_span3:last-child h4 + p + p:has-text(Obserwuj)
 peka.pl##div[class*="footer"] .goto-youtube > p
 pelikan.com##._social_links_footer
@@ -7377,8 +7406,6 @@ plock.eu##.mega-menu-link.fa-youtube-play
 plock.eu##li.ctaWrapper:nth-of-type(6):has(> a[href="pl/plock_na_facebooku.html"])
 plock.fm##a.box[href*="facebook.com/"]
 plock.fm##a.box[href*="instagram.com/"]
-plotek.pl##.footer_middle_links > li > [href^="https://www.facebook.com/"]
-plotek.pl##.likepage, .quizModule-sociall
 plotkibiznesowe.pl##.stream-item-above-header > a[href*="facebook.com/"] > img[src]
 pluginisle.pl##.ets_wa_whatsapp_block
 plus.pl##.mobile-hide.column.large-3.medium-6.small-12
@@ -7650,6 +7677,8 @@ pracownia.org.pl##._container-3 > ._col-2 > p:first-of-type, .bordered > ._conta
 pracowniaozdob.pl##.userfooter
 pracuj.pl###kansas-footer .footerMaIpqf
 pracuj.pl##a[data-social]
+pracujwlogistyce.pl##.pwl-channels div[onclick*=".com/"]
+pracujwlogistyce.pl##.pwl-share div[onclick*=".com"]
 pracujwunii.pl#?#.tile-wrapper_E4.tile-wrapper:has-text(Odwiedź nas na FB!)
 pragmago.pl##.tpgb-social-list
 praisethewear.com#?##main section ~ section:nth-last-child(2):has-text(na Instagramie)
@@ -7670,6 +7699,7 @@ prawodlasamorzadu.pl###social_plugin > .fb_button
 prawodrogowe.pl##div:nth-of-type(4) > .img-responsive
 prawosportowe.pl##.fb--btn, .tw--btn
 prawowroclaw.edu.pl##.social_widget_icon
+prawozywnosciowe.info##.sb_youtube .sby_footer
 precio.pl###secondary > .sidebar-title:has(+ .widget_alap_social_share_widget)
 precio.pl##.widget_alap_social_share_widget
 predkosc.pl###sharefacebook
@@ -7735,6 +7765,7 @@ programistka.com##.notumn_social_icons_widget
 programosy.pl#?#.left-col > div > p:has-text(Dołącz)
 programtv.naziemna.info###link-facebook
 programtv.naziemna.info###my-fb-panel
+programtv.onet.pl##.social.button
 programtv.onet.pl,w2b.pl##.fb.social
 programy.net.pl##.recommend-us
 programylojalnosciowe.com.pl###linkedinhov
@@ -7749,6 +7780,8 @@ projektowanie-wnetrz-online.pl##.elementor-widget-icon-list a[href*="youtube.com
 projektowanie-wnetrz-online.pl#?#.elementor-size-medium.elementor-heading-title:has-text(/^Społeczność:$/)
 projektpulsar.pl##.plr_article_toolbox_share_fb
 projektpulsar.pl##.plr_footer_share_icons
+proline.pl##.contact-info > .social-images
+proline.pl##.contact-info > .title:has(+ .social-images)
 proline.pl##a[href*="youtube.com/c/proline"] > img
 promocjawielkopolski.pl###pop_up
 promocje.al.to,promocje.x-kom.pl###app > div:first-child:first-of-type > div:last-child > div:last-child:nth-of-type(3) > div:only-child > div:only-child > div:last-child:nth-of-type(3) > div:only-child > h3:first-child, a[title^="Odwiedź nas na "]
@@ -7772,6 +7805,7 @@ prostoomuzyce.pl,urania.edu.pl###block-block-18
 prostozmostu.pl##.at_flat_counter
 prostywybor.vectra.pl##.stopka > div > div > a[href*=".com/"]
 proto.pl##.td-footer-wrap div.td_block_wrap:has(~ .tdm_block_socials) h3.tdm-title
+proton.me,protonvpn.com##.post-content + footer li:not(:has([component-export="CopyButton"]))
 proton.me,protonvpn.com##footer > div > div[data-testid="footer"] > div > div > div ~ ul > li:has(> a[href*="whatsapp"] > img)
 proton.me,protonvpn.com##footer > div > div[data-testid="footer"] > div > div > div ~ ul > li:has(> a[href]:not([href*="/feed"], [href*="whatsapp"], [href*="uservoice"]) > img)
 proton.me,protonvpn.com##footer a img[src*="/social/"][alt*="Obserwuj" i]
@@ -7858,6 +7892,7 @@ puritanpride.com.pl##.toggle-footer > p:first-of-type > a > img
 put.poznan.pl##.paragraph--type--social-media.paragraph a[href*=".com/"]
 put.poznan.pl##.social-media .link:has(.paragraph--type--social-media.paragraph a[href*=".com/"])
 putka.pl##.text-right.footer-boxes
+putka.pl##footer > div:first-child > div > div:first-child > div
 pwn.pl##.pages-socials a[href*=".com/"]
 pychotka.pl##a > img[src="no10/ffan.png"]
 pyrawkorei.pl###footerGroupLayer_pl ~ div a[href*=".com/"][target="_blank"]
@@ -8140,12 +8175,14 @@ romet.pl##.ct_w_footer_socials
 ronet.com.pl##.sliding-zam-fb, .sliding-zam-yt
 ronomed.com.pl###sc-ico-4 > .right > .ico
 rooader.pl##img[src="/files/image/facebook_2015_logo_detail.png"]
+rootblog.pl##.pk-social-links-item
 rosa24.pl##.icon-button__social-media
 rosarosie.iai-shop.com##center > a[href*=".com/"] > img[src*="/ikony-social"]
 rosebelle.pl#?##footer > div:has(h3:has-text(Śledź nas na Instagramie))
 rosenthal.pl###wysuwany_blog, #wysuwany_div
 roslinniejemy.org##.section-footer-right > h3
 roslinniejemy.org##.section-instagram
+rossmann.pl##div[class*="SocialProfiles"]
 rossmann.pl##footer > div:nth-child(2) > div:only-child > div:first-child > div:nth-child(2):has(a[href*="facebook.com/"])
 rossmann.pl##section section .content-center:has(a[href*=".facebook.com/"])
 rossmann.pl#?#hr ~ section > div > div > div:nth-child(2) > .h4:has-text(Znajdź nas)
@@ -8592,6 +8629,8 @@ sklepmatejko.pl#?#.footer-4 > p:has-text(ŚLEDŹ)
 sklepmonastyczny.pl##div.myaccount.block:nth-of-type(2)
 sklepogrodniczy.pl##div.banner-info:first-of-type
 sklepwelniany.pl##img[src="/pictures/like.jpg"]
+sklepy-cynamonowe.eu##.userfooter a[href*="facebook.com/"]
+sklepy-cynamonowe.eu##.userfooter span:has(+ a[href*="facebook.com/"])
 sklepy.muzyczne.studentnews.pl##nobr:nth-of-type(12), nobr:nth-of-type(13) > .menulnk
 sklepylemar.pl##header .custom > p:has(> span > span > strong > a[href*="facebook.com/"])::first-line { font-size: 0 !important }
 sklepyobuwnicze.pl##table.news:has(td a[href*="facebook.com/"])
@@ -8770,6 +8809,7 @@ sparta.com.pl##footer > .containers > div.top.row:first-of-type
 speak-up.pl###FB
 speak-up.pl###YT
 spece.it##.social-links > li:nth-of-type(-n+2)
+specialspace.pl##.scroll-left > div.block:has(> div > a[href*="facebook.com/"])
 speckable.pl##.ins-l-social-media
 speckable.pl#?#.ins-v-company-data strong:has-text(Znajdź nas)
 specshop.pl###menu_buttons > div.menu_button_wrapper:first-of-type > a > img
@@ -8778,6 +8818,7 @@ spedycje.pl###top_social
 speedapp.pl##.socials_container
 speedomat.pl##.wow:has(.c-icon span i[onclick*="share"]:not([onclick*="setClipboard"]))
 speedtest.net##.social-links-outer a.social-icon ~ a.social-icon
+speedtest.net##a[href*=".com/"]:is([href*="facebook.com"], [href*="x.com"])
 speedtest.net##div.pure-u-1:first-of-type > ul.menu-footer:nth-of-type(2)
 speedtest.pl##button[onclick*="facebook"]
 speedtest.pl##button[onclick*="twitter"]
@@ -8829,6 +8870,7 @@ spotawheel.pl##.footer div.columns:nth-of-type(3) > ul > li:nth-of-type(n+2):nth
 sprawy-karne.biz.pl###sow-editor-2 > .so-widget-sow-editor > .textwidget > p:nth-of-type(10), #sow-editor-4 > .so-widget-sow-editor > .textwidget > p:nth-of-type(10), #sow-editor-5 > .so-widget-sow-editor > .textwidget > p:nth-of-type(7)
 spreadshirt.pl##.order-lg-3.col-lg-2.col-md-3.col-12.ft-social > div > .row > div.col-12:first-of-type
 spreadshirt.pl##div.col-12:nth-of-type(2) > ul > li:nth-child(-n+4):not(:nth-child(3))
+sprzedajpodrecznik.pl##.elementor-widget-divider:has(+ .elementor-widget .elementor-social-icons-wrapper)
 sprzet-dyskotekowy.pl##.AW_socialSquares > a
 sps24.pl###baner187
 spshandel.pl###Koszyk > a[href*=".com/"] > img
@@ -8881,7 +8923,6 @@ stawiszynski.org##.widget_jupiterx_social.jupiterx-widget
 stawiszynski.org##ul.kiwi-floating-bar.rect.bottom
 steamaster.pl,welcome.home.pl##.footer-menu-social
 steamcommunity.com##a[class*="Share"][href*="/share/"]
-steamcommunity.com,steampowered.com##footer a[href*="bsky.app/"]
 stella.com.pl##.contact__buttonFb
 stepone.pl##.widget_wtrwidgetsocialicons
 sternaseo.pl##.ts-footer .center-box
@@ -8896,7 +8937,6 @@ stomatologiacichon.pl##.social-icons-desktop
 stomatologiacichon.pl##.social-icons-mobile
 stomatologkatowice.pl##.cta > a[href*="facebook.com/"]
 stomatologkatowice.pl##.sticky-buttons > li > a[href*="facebook.com/"]
-stompel.pl###ls > div.menuBox:nth-of-type(4)
 stool.pl##.instagram-social
 stop-cham.pl###block-2
 stopnadwadze.pl###bottom-bar
@@ -8958,6 +8998,8 @@ styl-sklep.pl##.ikona-fb.ikony-boczne
 styl-sklep.pl##.ikona-pi.ikony-boczne
 styl-sklep.pl##a[href*="facebook.com/STYL-Studio-"] > img
 styldladomu.pl###footgroup7 > ul > li:nth-child(4)
+stylion.pl##.CookiesModal
+stylion.pl##div.footer__section:nth-of-type(6)
 stylovy.pl##.header-flex-left
 subiektywnieofinansach.pl##.et-social-instagram
 suchylas.pl#?#.jPanel:has(h3:has-text(/FB|YouTube/))
@@ -8987,7 +9029,6 @@ superwnetrze.pl##footer .more.box > ul > li > a:not([href*="worldlux.pl"])
 suponwroclaw.pl##.clearfix.sf-contener > div:nth-of-type(4)
 suponwroclaw.pl##.urlfacebook
 suppi.pl##a[href*=".com/"][aria-label*="Suppi na"]
-support.eset.com##.social-icon:not(.social-icon-rss)
 support.garmin.com##.sp__quick-links__social-links
 support.github.com##footer a[href*=".com/"]:is([href*="facebook.com"], [href*="linkedin.com"], [href*="tiktok.com"], [href*="twitch.tv"], [href*="twitter.com"], [href*="youtube.com"])
 support.kaspersky.com##.footerLinkWrap:first-of-type p:nth-of-type(n+7):nth-of-type(-n+9)
@@ -9300,6 +9341,7 @@ top-opakowania.pl##.page-bottom-links__social
 top-oze.pl##.fLNicon
 top-potential.pl##.et_pb_social_media_follow_0, .et_pb_text_4
 topgal-plecaki.pl###social-panels > #fbstripe
+tophifi.pl##:is(header, footer) a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"] , [href*="youtube.com/"])
 toponline.pl##.col-12 > .box-title:has(a[href*="tiktok.com/"])
 topspozywcze.pl##a[class*="button"]:is([href*="facebook.com"], [href*="instagram.com"])
 toptun.pl###YouTube
@@ -9459,6 +9501,7 @@ tvs.pl##.author-twitter-link
 tvs.pl##.messenger-share-btn
 tvs.pl##.social-icons-item
 tvs.pl##.viber-share-btn
+tvs.pl##.wp-block-column > .flex > div:not([id], [class]):has(+ div.flex > a[href*="/sharer/"])
 tvs.pl##a.rounded-xl[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="youtube.com"])
 tvsudecka.pl##.article_summary.row > .col-sm-6:first-of-type > h5
 tvswietokrzyska.pl##.item-social-icons, .gkmod-1 .gkCols > div:nth-of-type(4)
@@ -10075,6 +10118,7 @@ worldbank.org##.lp__social_icon
 worldbox.pl##footer a[href="/pl"] ~ div:not([class], [id], [style])
 worldcam.pl##li > a[href*="facebook.com/worldcampl/"]
 worldcat.org###soclinks > li > a:not([href="#"])
+woshwosh.com##.kt-svg-icons.wp-block-kadence-icon
 wozniki.pl##a[href*="facebook.com/umwozniki"]
 wp.pl###wp-menu-services + div:has(> #socials-list)
 wp.pl,~www.wp.pl##.social-links a
@@ -11561,6 +11605,7 @@ make-cash.pl,pecetowicz.pl,samequizy.pl,swiatebookow.pl#@#.fa-facebook-official
 onet.pl,plejada.pl#@#.Instagram
 patrz.pl#@#.likes
 pecetowicz.pl#@#.fa-twitter
+pecetowicz.pl#@#.ipsShareButton
 polnapol.com.pl#@#ul[aria-label="Pasek społecznościowy"], ul[aria-label="Social Bar"]
 rkb.pl#@#.fb-top
 shinden.pl#@#.fa-youtube-play
